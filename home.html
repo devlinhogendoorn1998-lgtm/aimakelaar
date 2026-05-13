@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Makelaar | De Toekomst van Exclusief Wonen</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="home.html" class="logo">AI<span>MAKELAAR</span></a>
+            <button id="hamburger-btn" class="hamburger" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div id="menu-overlay" class="menu-overlay"></div>
+    <ul class="side-menu" id="side-menu">
+        <li class="side-accordion">
+            <button class="acc-toggle-btn">AANBOD <span class="acc-arrow">&#9660;</span></button>
+            <ul class="side-submenu">
+                <li><a href="nieuwbouw.html">Nieuwbouw</a></li>
+                <li><a href="villa.html">Villa's</a></li>
+                <li><a href="appartementen.html">Appartementen</a></li>
+                <li><a href="rijtjeshuis.html">Rijtjeshuis</a></li>
+                <li><a href="landhuis.html">Landhuis</a></li>
+            </ul>
+        </li>
+        <li class="menu-divider"></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Hero Sectie -->
+    <header class="hero">
+        <div class="hero-content">
+        <img src="img/logo-ai.webp"
+             alt="AI Makelaar Logo"
+             class="hero-logo"
+             fetchpriority="high"
+             width="1000" height="740">
+            <h1>De Toekomst van Vastgoed</h1>
+            <p>Luxe woningen, intelligent gepresenteerd.</p>
+        </div>
+    </header>
+
+    <!-- Over Ons -->
+    <section class="about container">
+        <h2>OVER ONS</h2>
+        <div class="divider-gold"></div>
+        <p>Geavanceerde AI-Tools: We maken gebruik van de nieuwste ontwikkelingen op het gebied van kunstmatige intelligentie om u te voorzien van gepersonaliseerde woningaanbevelingen, nauwkeurige waardebepalingen en intelligente marktinformatie.
+
+Menselijke Expertise: Ons team van ervaren en toegewijde makelaars combineert hun marktkennis met de inzichten van onze AI-tools om u te voorzien van op maat gemaakt advies en begeleiding.
+
+Naadloze Klantervaring: We streven naar een naadloze en gepersonaliseerde ervaring voor elke klant, van de eerste zoekopdracht tot de sleuteloverdracht.
+
+Maatschappelijke Betrokkenheid: We zijn actief betrokken bij de gemeenschappen waarin we werken en streven ernaar een positieve impact te hebben op de wereld om ons heen.</p>
+    </section>
+
+    <!-- Sectie: Onze Vastgoedmarkten -->
+    <section class="latest-listings container">
+        <h2>HET AANBOD</h2>
+        <div class="divider-gold"></div>
+        <p class="section-intro">Van modern stedelijk wonen tot de meest exclusieve landgoederen.</p>
+
+        <div class="listing-grid">
+            
+            <!-- 1. Rijtjeshuis (De Basis) -->
+            <article class="listing-card">
+                <div class="img-box">
+                    <img src="img/rijtjeshuis-800w.webp" alt="Modern Rijtjeshuis" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <span class="category">Rijtjeshuis</span>
+                    <h3>Eengezinswoning De Veluwe</h3>
+                    <p class="price">€ 425.000 k.k.</p>
+                    <a href="rijtjeshuis.html" class="card-btn">BEKIJK AANBOD</a>
+                </div>
+            </article>
+
+            <!-- 2. Appartement (Stedelijk Luxe) -->
+            <article class="listing-card">
+                <div class="img-box">
+                    <img src="img/appartement-800w.webp" alt="Luxe Appartement" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <span class="category">Appartement</span>
+                    <h3>Penthouse Centrum Amersfoort</h3>
+                    <p class="price">€ 675.000 k.k.</p>
+                    <a href="appartementen.html" class="card-btn">BEKIJK AANBOD</a>
+                </div>
+            </article>
+
+            <!-- 3. Landhuis (Buitenwonen) -->
+            <article class="listing-card">
+                <div class="img-box">
+                    <img src="img/landhuis-800w.webp" alt="Statig Landhuis" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <span class="category">Landhuis</span>
+                    <h3>Landgoed De Heuvelrug</h3>
+                    <p class="price">€ 1.850.000 k.k.</p>
+                    <a href="landhuis.html" class="card-btn">BEKIJK AANBOD</a>
+                </div>
+            </article>
+
+            <!-- 4. Villa (De Top) -->
+            <article class="listing-card">
+                <div class="img-box">
+                    <img src="img/villa-800w.webp" alt="Exclusieve Villa" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <span class="category">Villa</span>
+                    <h3>The White House Edition</h3>
+                    <p class="price">€ 3.900.000 k.k.</p>
+                    <a href="villa.html" class="card-btn">BEKIJK AANBOD</a>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Formulier -->
+    <section id="contact" class="contact-section">
+        <div class="container-narrow">
+            <h2>NEEM CONTACT OP</h2>
+            <form class="ai-form">
+                <input type="text" placeholder="Naam" required>
+                <input type="email" placeholder="E-mail" required>
+                <select name="markt" required>
+                    <option value="" disabled selected>Kies uw markt...</option>
+                    <option value="nieuwbouw">Nieuwbouw</option>
+                    <option value="villa">Villa's</option>
+                    <option value="appartement">Appartementen</option>
+                    <option value="rijtjeshuis">Rijtjeshuis</option>
+                    <option value="landhuis">Landhuis</option>
+                </select>
+                <textarea placeholder="Uw bericht"></textarea>
+                <button type="submit" class="btn-gold">VERSTUUR NAAR SPECIALIST</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+
+            <!-- Kolom 1: Over AI Makelaar -->
+            <div class="footer-column">
+                <div class="footer-logo">AI<span>MAKELAAR</span></div>
+                <p>De nieuwe standaard in luxe vastgoed. Wij combineren menselijke expertise met de precisie van AI.</p>
+            </div>
+
+            <!-- Kolom 2: Werkgebieden -->
+            <div class="footer-column">
+                <h3>WERKGEBIEDEN</h3>
+                <ul>
+                    <li><a href="#">Makelaar Baarn</a></li>
+                    <li><a href="#">Makelaar Zeist</a></li>
+                    <li><a href="#">Makelaar Amersfoort</a></li>
+                    <li><a href="#">Makelaar Utrecht</a></li>
+                    <li><a href="#">Makelaar Soest</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 3: Segmenten -->
+            <div class="footer-column">
+                <h3>SEGMENTEN</h3>
+                <ul>
+                    <li><a href="rijtjeshuis.html">Rijtjeshuis</a></li>
+                    <li><a href="appartementen.html">Appartementen</a></li>
+                    <li><a href="landhuis.html">Landhuizen</a></li>
+                    <li><a href="villa.html">Exclusieve Villa's</a></li>
+                    <li><a href="nieuwbouw.html">Nieuwbouw</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 4: Contact & Socials -->
+            <div class="footer-column">
+                <h3>CONTACT</h3>
+                <p>Hoofdstraat 1, Baarn</p>
+                <p>info@aimakelaar.nl</p>
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">LI</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="divider-gold footer-divider"></div>
+            <p>&copy; 2026 AI Makelaar &mdash; Alle rechten voorbehouden. Powered by <a href="https://ttdigitaldesign.nl" target="_blank" rel="noopener">ttdigitaldesign</a></p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
